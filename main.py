@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: made the AI's misreading of the prompt more deadpan.
 LINE = (
-    "Sorry — my context window saw 'force' and 'Friday' in the same prompt "
-    "and concluded this was a team-building exercise."
+    "Sorry — my context window saw 'force' and 'Friday' together and "
+    "filed it under team-building. The branch never stood a chance."
 )
 
 
